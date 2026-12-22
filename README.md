@@ -41,7 +41,7 @@ It's **hidden, not secret**: the code is public, so don't put anything private i
 
 1. Push this folder to a public repository named `cardinal-packages`.
 2. Go to **Settings → Pages**, set the source to the `main` branch and the `/ (root)` folder, then save.
-3. The site appears at `https://itsbryfrost.github.io/cardinal-packages/`.
+3. The site appears at `https://ogabrielkrl.github.io/cardinal-packages/`.
 
 For each release, bump `VERSION` in `js/data.js` and `version.json` to the same number, and add a `changelog.json` entry.
 When the number changes, pages people already have open show "A new version is ready".
