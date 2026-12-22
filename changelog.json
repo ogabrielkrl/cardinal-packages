@@ -1,0 +1,14 @@
+{
+  "next": [],
+  "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-22",
+      "notes": {
+        "en": ["First version: tier cards, package builder, package quiz, ready-made bundles and info cards, in English, Portuguese and Spanish."],
+        "pt": ["Primeira versão: cards dos níveis, montador de pacotes, quiz de pacotes, pacotes prontos e cards de informação, em inglês, português e espanhol."],
+        "es": ["Primera versión: tarjetas de niveles, armador de paquetes, quiz de paquetes, paquetes listos y tarjetas de información, en inglés, portugués y español."]
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title"><title id="title">Cardinal</title>
+<rect width="256" height="256" rx="48" fill="#15181C"/>
+<g transform="translate(40,40) scale(0.6875)">
+<path fill="#F6F3EC" d="M128,8 L153,103 L248,128 L153,153 L128,248 L103,153 L8,128 L103,103 Z"/>
+<path fill="#F6F3EC" d="M193,63 L152,128 L193,193 L128,152 L63,193 L104,128 L63,63 L128,104 Z"/>
+<path fill="#C43C2E" d="M128,8 L153,103 L103,103 Z"/>
+</g>
+</svg>
