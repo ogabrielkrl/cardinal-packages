@@ -371,7 +371,7 @@ function renderBanner() {
 function renderFooter() {
   $("#foot").innerHTML = `<div class="foot-inner">
     <span>${esc(t("ui.footerPrivacy"))} · v${VERSION}</span>
-    <a class="made" href="https://itsbryfrost.github.io/" target="_blank" rel="noopener"><img src="assets/studio-signature.svg" alt="${esc(t("ui.footerMadeBy"))}" width="98" height="25"></a>
+    <a class="made" href="https://ogabrielkrl.github.io/" target="_blank" rel="noopener"><img src="assets/studio-signature.svg" alt="${esc(t("ui.footerMadeBy"))}" width="98" height="25"></a>
   </div>`;
 }
 
